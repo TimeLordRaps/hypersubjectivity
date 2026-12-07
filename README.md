@@ -13,3 +13,5 @@ python -u -m unittest discover -s tests -v
 ```
 
 The suite uses only the standard library and prints each named test. Standard-library `unittest` has no per-test process isolation or automatic hung-test stack dump. No physical unit is assigned to subject, perspective, object, or reality-kind identifiers.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
